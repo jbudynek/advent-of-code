@@ -9,6 +9,7 @@ def print_time(t_start, t_end):
 # Example (from a dNN.py in a year folder, run as `python dNN.py`):
 #
 #   import sys
+#   from timeit import default_timer as timer  # noqa: F401
 #
 #   sys.path.append("../tools")
 #   from timing import print_time, timer
