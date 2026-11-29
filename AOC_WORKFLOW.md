@@ -28,7 +28,7 @@ All three read `SESSION_TOKEN` from `tools/.env` and write their output in the c
 2. **Download part 1 text** (saved to `puzzle_YYYY_D_1.txt`, gitignored):
    `conda run -n <ENV> python ../tools/dl_puzzle.py YYYY D 1`, then read it.
 3. **Write `dD.py`** (zero-padded, e.g. `d07.py`) with:
-   - a header comment: "Algorithm (code written by MAI Code 2 Flash, a GitHub Copilot coding model)",
+   - a header comment with the name of the AI model used: "Algorithm (code written by <AI_Model>)",
      in English, explaining the big idea;
    - `ipt_test` from the puzzle example and `ipt_puzzle = open("input.txt").read().strip()`;
    - the solution functions;
