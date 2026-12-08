@@ -1,8 +1,12 @@
 # Advent of code
 
-November 2026: I jumped the shark and wrote `AOC_WORKFLOW.md` to guide Claude. It was fun to write it, but now where has all the fun gone?
-
 Usual disclaimer: the code gets the job done. It's raw and mostly inelegant! (When written by me)
+
+## 2026
+
+Python with AI.
+
+November 2026: I jumped the shark and wrote `AOC_WORKFLOW.md` to guide an AI coding agent (tested with Github Copilot and Claude). It was interesting to write it, but now where has all the fun gone?
 
 ## 2025
 

@@ -29,17 +29,17 @@ All three read `SESSION_TOKEN` from `tools/.env` and write their output in the c
    `conda run -n <ENV> python ../tools/dl_puzzle.py YYYY D 1`, then read it.
 3. **Write `dD.py`** (zero-padded, e.g. `d07.py`) with:
    - a header comment with the name of the AI model used: "Algorithm (code written by <AI_Model>)",
-     in English, explaining the big idea;
+     in English, explaining the big idea (say explicitly that it's for part 1);
    - `ipt_test` from the puzzle example and `ipt_puzzle = open("input.txt").read().strip()`;
    - the solution functions;
    - asserts on the example's expected answers, before touching the real input.
 4. **Run it** (`conda run -n <ENV> python dD.py`), fix until the tests pass, then show the part 1 answer
-   and explain the big idea.
+   and explain the big idea in your output.
 5. **Submit part 1:** `conda run -n <ENV> python ../tools/submit.py YYYY D 1 <answer>`.
    If not CORRECT: tell the user and stop.
 6. **Download part 2 text:** `conda run -n <ENV> python ../tools/dl_puzzle.py YYYY D 2`, then read it.
 7. **Extend `dD.py`:** add part 2 solution and example test, update the header
-   with part 2's big idea, run it, show the answer and explain the big idea.
+   with part 2's big idea (say explicitly that it's for part 2), run it, show the answer and explain the big idea in your output.
 8. **Submit part 2:** `conda run -n <ENV> python ../tools/submit.py YYYY D 2 <answer>`, report the result.
 9. **Finish:** append the results as comments at the very end of `dD.py`:
    ```
